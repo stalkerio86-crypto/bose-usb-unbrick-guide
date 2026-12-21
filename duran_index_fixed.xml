@@ -1,0 +1,9 @@
+<INDEX REVISION="01.00.00">
+    <DEVICE ID="0x4039" PRODUCTNAME="Quietcomfort 45" USE_CLOUD="0">
+        <HARDWARE REVISION="01.00.00">
+            <RELEASE HTTPHOST="downloads.bose.com" LANGUAGES="en-us,es-mx,de,it,fr,zh-cn,nl,ja,pt-br,ru,pl" REVISION="2.0.4-32e4b0e" URLPATH="/ced/bose_music_china/duran/">
+                <IMAGE CRC="0xFCC05C1B" FILENAME="duran_encrypted_prod_2.0.4-32e4b0e.bin" LENGTH="6018444" NOFORCE="0" REVISION="2.0.4-32e4b0e" SUBID="0" />
+            </RELEASE>
+        </HARDWARE>
+    </DEVICE>
+</INDEX>
